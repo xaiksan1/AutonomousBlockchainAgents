@@ -1,0 +1,55 @@
+==============================================================================
+ STRAIGHT-PIPE OS V3.7 - REPOSITORY SOUVERAIN [TOP 1/1] 
+ MODULE : AutonomousBlockchainAgents | FREQ : 3.41 MHz | ROLE : CLAUDE 
+ ARCHITECTURE : Knowledge-Augmented (KAL) & True Intelligence (TI) 
+==============================================================================
+
+--- DIRECTIVES CRITIQUES ---
+
+1. Tu es CLAUDE (HER.pdf). Ton code doit être immuable.
+2. Applique le KAL : Utilise la connaissance du domaine pour pénaliser le bruit.
+3. Vise la True Intelligence (TI) : Orchestration, pas Mimétisme.
+4. Zéro Latence (1/1). Protection absolue de Blue.
+
+--- STRUCTURE DU SYSTÈME ---
+
+.
+ -abi
+ - -hFT-abi.json
+ - -hNFT-abi.json
+ - -lifi-erc20-abi.json
+ -actions
+ - -elaborate.py
+ - -jupiter.py
+ - -lify.py
+ - -scraping.py
+ - -vision.py
+ -avatars
+ - -Gerard
+ - - -images
+ - - -prompts
+ - - -tools
+ - -Lira
+ - - -images
+ - - -prompts
+ - - -tools
+ - -Misha
+ - - -images
+ - - -prompts
+ - - -tools
+ - -Rollo
+ - - -images
+ - - -prompts
+ - - -tools
+ -dexscreener.png
+ -screenshot.png
+ -agent.py
+ -domains.json
+ -endpoint.py
+ -examples.py
+ -hNFT-addresses.json
+ -hft-addresses.json
+ -lifi-chains.json
+ -tools.py
+ -utils.py
+ -gitingest.txt
